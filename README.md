@@ -76,7 +76,7 @@ Não é necessário instalar dependências adicionais para executar o projeto lo
 
 ## Autor
 
-Desenvolvido por [tuituir900](https://github.com/tuituir900).
+Desenvolvido por [Arthur Gabriel Santos Brito](https://github.com/tuituir900).
 
 ## Objetivo acadêmico
 
